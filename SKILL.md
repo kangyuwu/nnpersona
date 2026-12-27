@@ -1,5 +1,5 @@
 ---
-name: skill-nnpersona
+name: nnpersona
 description: Enforce natural human imperfections, realistic skin/hair/makeup details, smartphone lens optics, uneven lighting, clothing texture, and lived-in backgrounds when writing or refining photorealistic portrait prompts. Use for human portrait or lifestyle photo prompts where the goal is authentic realism without beauty filters or over-retouching.
 ---
 

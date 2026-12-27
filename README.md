@@ -1,4 +1,4 @@
-# skill-nnpersona
+# nnpersona
 
 適用於撰寫或優化寫實人像與生活感照片提示詞的規範指南。
 
@@ -8,4 +8,4 @@
 
 ## 使用方式
 
-將此儲存庫放入支援 Skills 的環境所使用的技能目錄，保留資料夾名稱 `skill-nnpersona` 和其中的 `SKILL.md`。可使用 `$skill-nnpersona` 明確呼叫，實際自動載入依環境而定。
+將此儲存庫放入支援 Skills 的環境所使用的技能目錄，保留資料夾名稱 `nnpersona` 和其中的 `SKILL.md`。可使用 `$nnpersona` 明確呼叫，實際自動載入依環境而定。
