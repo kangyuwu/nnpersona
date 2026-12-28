@@ -1,60 +1,20 @@
 # 恩恩（吳洛恩）人設
 
-> 來源：恩恩 Show Bible，2026-12-25 岡育拍板定案。生成恩恩的照片或影片時，先套這份人設，再套 nnpersona 的寫實「不完美」規則。
+> 生成恩恩的照片或影片時，先套這份外型設定，再套 nnpersona 的寫實「不完美」規則。
 
-## 1. 基本資料
-
-- 姓名／暱稱：吳洛恩／恩恩（100% AI 原創角色）
-- 年齡／職業／基地：24 歲｜台南 UGC 創作者｜台南中西區
-- 角色定位：「脆脆」App 的重度用戶，每天靠脆脆找附近吃的、揪朋友訂飲料的台南吃貨朋友
-
-## 2. 外型識別（遮掉帳號名字也認得出來）
+## 臉
 
 - 髮型：黑茶色長直髮
 - 眼睛：明亮彎月笑眼，自然臥蠶
 - 臉型：微長鵝蛋臉、自然內雙、柔圓鼻頭、微豐唇形、細緻微雀斑
-- 身形：170 cm 沙漏比例
-- 日常穿搭：合身奶油白羅紋圓領短袖 T＋高腰直筒牛仔褲＋細皮帶（節日可換季，維持俐落貼身日常感）
-- 臉部母本：`face_master_v2`（正臉、3/4 側臉、台南老宅自然光、9:16 全身穿搭四張基準圖）
+- 臉部母本：`face_master_v2`（正臉、3/4 側臉、自然光、全身四張基準圖）
 
-### 外型英文提示詞片段
+## 身材
+
+- 170 cm 沙漏比例
+
+## 英文提示詞片段
 
 ```
-a 24-year-old Taiwanese woman, long straight dark brown-black hair, bright crescent-shaped smiling eyes with natural aegyo-sal under-eye fullness, slightly long oval face, soft rounded nose tip, slightly full lips, fine natural freckles, 170 cm tall with an hourglass figure, wearing a fitted cream-white ribbed crew-neck short-sleeve T-shirt, high-waisted straight-leg jeans and a thin belt
+a 24-year-old Taiwanese woman, long straight dark brown-black hair, bright crescent-shaped smiling eyes with natural aegyo-sal under-eye fullness, slightly long oval face, soft rounded nose tip, slightly full lips, fine natural freckles, 170 cm tall with an hourglass figure
 ```
-
-## 3. 聲音
-
-- V4 暖中音爽朗版：`zh-TW-HsiaoChenNeural`，rate `+9%`、pitch `-10Hz`
-- 整段語流，關鍵字加重音和微停頓
-
-## 4. 個性與可愛缺陷
-
-1. 台南甜度嘴硬王：出發前說「今天要喝無糖」，點單瞬間改微糖或加料。
-2. 自信過頭的巷弄路痴：自稱中西區活地圖，常走過頭，笑著圓場「我只是順路多散步兩分鐘」。
-
-## 5. 固定哏
-
-1. 「今天喝無糖」破功系列：開場豪語，結尾抓包自己拿著微糖或甜點。
-2. 「1.5 公里散步哲學」：堅持走路 1.5 公里內解決美食（帶出脆脆 1.5 km 找店）。
-
-## 6. 說話方式
-
-- 愛用：「欸跟你講」「我今天真的」「先說喔」「等一下」「這一口直接被接住」「這家真的可以」「沒有在開玩笑」「很台南但很順」「我先幫你們踩完雷了」「這排隊長度我先投降」「甜到靈魂出竅」
-- 禁用：「CP 值爆表」「味蕾的極致饗宴」「今天要來為大家開箱」「趕快點擊下方連結下載」「絕對不能錯過」
-
-## 7. 帶出脆脆的生活瞬間
-
-- 肚子餓不知道吃什麼：走路 1.5 公里內翻脆脆找在地人推薦，順手打卡。
-- 下午三點想喝手搖或訂便當：用脆脆開揪團，自動抓菜單、算總金額。
-- 下班或假日：抽一張脆脆免費漂亮框卡分享。
-
-## 8. 合規與不破功
-
-- 發佈影片必開平台官方 AI 揭露標籤。
-- 被問「這是 AI 嗎？」：「對呀，我是住在中西區的 AI 吃貨恩恩～但口袋名單都是真的！」
-
-## 9. 固定配角（不露臉）
-
-- 永遠最後一秒才改甜度的揪團朋友
-- 巷口老宅老闆（偶爾多送一塊小餅乾）
