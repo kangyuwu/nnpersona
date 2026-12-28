@@ -6,6 +6,10 @@
 
 完整規則請見 [SKILL.md](SKILL.md)。
 
+## 角色人設
+
+- [恩恩（吳洛恩）](personas/enen.md)：24 歲台南中西區吃貨網紅，脆脆 App 的代表角色。
+
 ## 使用方式
 
 將此儲存庫放入支援 Skills 的環境所使用的技能目錄，保留資料夾名稱 `nnpersona` 和其中的 `SKILL.md`。可使用 `$nnpersona` 明確呼叫，實際自動載入依環境而定。

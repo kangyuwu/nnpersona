@@ -37,6 +37,14 @@ description: Enforce natural human imperfections, realistic skin/hair/makeup det
 
 - 禁止使用美肌濾鏡或過度修圖。
 
+## 6. 角色人設
+
+要生成固定角色時，先讀 `personas/` 裡該角色的人設檔，把外型識別寫進提示詞，再套上面的寫實規則。
+
+| 角色 | 檔案 |
+|---|---|
+| 恩恩（吳洛恩） | [personas/enen.md](personas/enen.md) |
+
 ## 使用原則
 
 - 核心目標是重現人類特有的「不完美」，而非追求無瑕棚拍感。
