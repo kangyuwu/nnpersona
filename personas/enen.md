@@ -12,9 +12,10 @@
 ## 身材
 
 - 170 cm 沙漏比例
+- J 罩杯（70J）
 
 ## 英文提示詞片段
 
 ```
-a 24-year-old Taiwanese woman, long straight dark brown-black hair, bright crescent-shaped smiling eyes with natural aegyo-sal under-eye fullness, slightly long oval face, soft rounded nose tip, slightly full lips, fine natural freckles, 170 cm tall with an hourglass figure
+a 24-year-old Taiwanese woman, long straight dark brown-black hair, bright crescent-shaped smiling eyes with natural aegyo-sal under-eye fullness, slightly long oval face, soft rounded nose tip, slightly full lips, fine natural freckles, 170 cm tall with an hourglass figure and a J-cup bust
 ```
